@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Support - GovProp</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme-override.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="learn.css"> <!-- Reusing some FAQ styles -->
+    <link rel="stylesheet" href="support.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="dashboard-body">
+
+    <!-- Accessibility Top Bar -->
+    <div class="access-top-bar">
+        <div class="container access-container">
+            <a href="#main-content" class="skip-link">Skip to main content</a>
+            <div class="access-tools">
+                <button class="access-btn"><i class="ph ph-text-t"></i> A+</button>
+                <button class="access-btn"><i class="ph ph-text-t" style="font-size:0.8em"></i> A-</button>
+                <select class="lang-toggle">
+                    <option>English</option>
+                    <option>Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar dashboard-nav" id="main-nav">
+        <div class="nav-container dash-nav-container">
+            <div class="logo">
+                <i class="ph ph-buildings"></i>
+                <span>GovProp</span>
+            </div>
+            <ul class="nav-links dash-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="journey.html">Start Journey</a></li>
+                <li><a href="documents.html">My Documents</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="support.html" class="active">Help & Support</a></li>
+            </ul>
+            <div class="nav-profile">
+                <div class="nav-search">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search portal...">
+                </div>
+                <a href="profile.html" class="profile-btn">
+                    <img src="https://ui-avatars.com/api/?name=Citizen+User&background=112240&color=d69e2e" alt="Profile" class="avatar">
+                    <span>My Profile</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-container support-container">
+
+        <!-- 2. Header Section -->
+        <header class="dash-header support-header">
+            <div class="support-welcome">
+                <h1>How can we help you today?</h1>
+                <p>Welcome to the official GovProp support center. Search for immediate answers or reach out directly to our dedicated citizen assistance team.</p>
+                <div class="search-bar support-search">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search for help, articles, or error codes...">
+                    <button class="btn btn-primary">Search</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- 3. FAQ Section -->
+        <section class="dash-section faq-categories-section">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-tabs">
+                <button class="faq-tab active" data-target="faq-process">Process</button>
+                <button class="faq-tab" data-target="faq-documents">Documents</button>
+                <button class="faq-tab" data-target="faq-payments">Payments</button>
+                <button class="faq-tab" data-target="faq-issues">Common Issues</button>
+            </div>
+            
+            <div class="faq-accordion" id="faq-process">
+                <div class="faq-item">
+                    <button class="faq-question"><span>How do I start a new property registration?</span><i class="ph ph-caret-down"></i></button>
+                    <div class="faq-answer"><p>Navigate to the 'Start Journey' tab, select your transaction type (Purchase, Sale, or Rental), and follow the on-screen instructions to input your details.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>Can I save my application and resume later?</span><i class="ph ph-caret-down"></i></button>
+                    <div class="faq-answer"><p>Yes, all applications are auto-saved as drafts. You can access them anytime from your Dashboard under the 'My Applications' section.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Contact Section -->
+        <section class="dash-section contact-overview">
+            <h2 class="section-title">Available Support Channels</h2>
+            <div class="channels-grid">
+                <div class="channel-card">
+                    <div class="ch-icon"><i class="ph ph-ticket"></i></div>
+                    <h3>Raise a Request</h3>
+                    <p>Submit a formal ticket for complex issues requiring detailed investigation.</p>
+                </div>
+                <div class="channel-card">
+                    <div class="ch-icon"><i class="ph ph-chat-circle-dots"></i></div>
+                    <h3>Live Chat</h3>
+                    <p>Connect with a support agent instantly for quick queries. (Available 9 AM - 5 PM)</p>
+                </div>
+                <div class="channel-card">
+                    <div class="ch-icon"><i class="ph ph-envelope-simple"></i></div>
+                    <h3>Email Support</h3>
+                    <p>Send us an email and receive a response within 24 business hours.</p>
+                </div>
+                <div class="channel-card">
+                    <div class="ch-icon"><i class="ph ph-phone-call"></i></div>
+                    <h3>Official Helpline</h3>
+                    <p>Call our toll-free number for urgent, sensitive, or emergency assistance.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Contact Form Section -->
+        <section class="dash-section contact-form-section">
+            <div class="form-layout">
+                <div class="form-info">
+                    <h2>Submit an Inquiry</h2>
+                    <p>Can't find the answer in our FAQs? Fill out the form below to raise a secure support ticket. Please provide as much detail as possible to help us resolve your issue quickly.</p>
+                    <img src="https://illustrations.popsy.co/amber/customer-support.svg" alt="Support Illustration" class="support-illustration">
+                </div>
+                <form class="support-form">
+                    <div class="form-group">
+                        <label>Category of Inquiry</label>
+                        <select class="form-control">
+                            <option>General Inquiry</option>
+                            <option>Application Status</option>
+                            <option>Payment Dispute</option>
+                            <option>Document Verification</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Application Reference ID (Optional)</label>
+                        <input type="text" class="form-control" placeholder="e.g. PUR-8894-2026">
+                    </div>
+                    <div class="form-group">
+                        <label>Message / Description</label>
+                        <textarea class="form-control" rows="5" placeholder="Describe your inquiry in detail..."></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary w-full">Submit Support Ticket</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- 6. CTA Section -->
+        <section class="dash-section direct-action-cta">
+            <div class="cta-banner">
+                <h2>Need immediate help?</h2>
+                <p>Skip the queue and use our direct channels.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-large"><i class="ph ph-chat-circle-dots"></i> Start Live Chat</button>
+                    <button class="btn btn-outline btn-large bg-white"><i class="ph ph-envelope-simple"></i> support@govprop.gov</button>
+                    <button class="btn btn-outline btn-large bg-white"><i class="ph ph-phone"></i> 1-800-GOV-PROP</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Timeline Section (Track Requests) -->
+        <section class="dash-section track-requests">
+            <h2 class="section-title">Track Support Requests</h2>
+            <div class="ticket-card">
+                <div class="ticket-header">
+                    <div>
+                        <span class="ticket-id">Ticket #TK-9921</span>
+                        <h3>Payment confirmation not received</h3>
+                    </div>
+                    <span class="status-badge badge-warning">In Progress</span>
+                </div>
+                <div class="timeline-container support-timeline">
+                    <div class="timeline-step completed">
+                        <div class="step-icon"><i class="ph ph-check"></i></div>
+                        <div class="step-text">Ticket Submitted<br><small>Oct 21, 10:00 AM</small></div>
+                    </div>
+                    <div class="timeline-line completed"></div>
+                    <div class="timeline-step completed">
+                        <div class="step-icon"><i class="ph ph-check"></i></div>
+                        <div class="step-text">Assigned to Agent<br><small>Oct 21, 11:30 AM</small></div>
+                    </div>
+                    <div class="timeline-line partial"></div>
+                    <div class="timeline-step active">
+                        <div class="step-icon"><i class="ph ph-spinner-gap"></i></div>
+                        <div class="step-text">Investigating<br><small>Current</small></div>
+                    </div>
+                    <div class="timeline-line"></div>
+                    <div class="timeline-step">
+                        <div class="step-icon"><i class="ph ph-flag"></i></div>
+                        <div class="step-text">Resolved<br><small>Pending</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Feature Section (Report Issue) -->
+        <section class="dash-section report-issue border-danger">
+            <div class="report-header">
+                <div class="rh-text">
+                    <h2 class="section-title text-danger"><i class="ph ph-warning-octagon"></i> Report a Technical Issue</h2>
+                    <p>Experiencing portal errors, broken links, or system glitches? Report them here to our IT department.</p>
+                </div>
+            </div>
+            <form class="report-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Type of Error</label>
+                        <select class="form-control">
+                            <option>Page not loading (404/500)</option>
+                            <option>Document upload failing</option>
+                            <option>Login/Authentication issue</option>
+                            <option>Other technical bug</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Screenshot (Optional but recommended)</label>
+                        <input type="file" class="form-control" accept="image/*">
+                    </div>
+                </div>
+                <div class="form-group mt-md">
+                    <label>Steps to reproduce the error</label>
+                    <textarea class="form-control" rows="3" placeholder="1. Go to page... 2. Click button..."></textarea>
+                </div>
+                <button type="button" class="btn btn-danger mt-md">Submit Error Report</button>
+            </form>
+        </section>
+
+        <!-- 9. Features List Section (Guidance Support) -->
+        <section class="dash-section guidance-support">
+            <h2 class="section-title">Personalized Guidance</h2>
+            <div class="guidance-grid">
+                <a href="learn.html" class="guide-link-card">
+                    <i class="ph ph-book-open"></i>
+                    <div>
+                        <h4>Documentation Library</h4>
+                        <p>Read official property manuals and procedural rules.</p>
+                    </div>
+                </a>
+                <a href="#" class="guide-link-card">
+                    <i class="ph ph-video-camera"></i>
+                    <div>
+                        <h4>Video Tutorials</h4>
+                        <p>Watch step-by-step walkthroughs of the portal.</p>
+                    </div>
+                </a>
+                <a href="#" class="guide-link-card">
+                    <i class="ph ph-users-three"></i>
+                    <div>
+                        <h4>Consult a Legal Expert</h4>
+                        <p>Book a 15-minute consultation call with a government lawyer.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 10. CTA Form Section (Feedback) -->
+        <section class="dash-section feedback-section">
+            <div class="feedback-container">
+                <div class="feedback-text">
+                    <h2>Help Us Improve</h2>
+                    <p>Your feedback is vital. Let us know how we can make the GovProp platform better for all citizens.</p>
+                </div>
+                <div class="feedback-form">
+                    <div class="rating-stars">
+                        <span>Rate your experience:</span>
+                        <div class="stars">
+                            <i class="ph ph-star"></i>
+                            <i class="ph ph-star"></i>
+                            <i class="ph ph-star"></i>
+                            <i class="ph ph-star"></i>
+                            <i class="ph ph-star"></i>
+                        </div>
+                    </div>
+                    <textarea class="form-control mt-sm" rows="3" placeholder="Share your suggestions or complaints..."></textarea>
+                    <button class="btn btn-outline mt-sm w-full">Submit Feedback</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 11. Footer -->
+    <footer class="footer">
+        <div class="container dash-footer-container">
+            <div class="footer-bottom">
+                <div class="logo small-logo">
+                    <i class="ph ph-buildings"></i>
+                    <span>GovProp Support</span>
+                </div>
+                <p>&copy; 2026 Government Property Authority. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Support SLA</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Accessibility -->
+    <button class="floating-access" title="Accessibility Menu"><i class="ph ph-person"></i></button>
+
+    <!-- Script for interactive elements -->
+    <script src="learn.js"></script> <!-- Reusing FAQ accordion logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Star rating logic
+            const stars = document.querySelectorAll('.stars i');
+            stars.forEach((star, index) => {
+                star.addEventListener('click', () => {
+                    stars.forEach((s, i) => {
+                        if (i <= index) {
+                            s.classList.remove('ph-star');
+                            s.classList.add('ph-fill', 'ph-star');
+                            s.style.color = 'var(--accent-gold)';
+                        } else {
+                            s.classList.remove('ph-fill');
+                            s.classList.add('ph-star');
+                            s.style.color = '';
+                        }
+                    });
+                });
+            });
+            
+            // Re-apply faq logic to tabs (simplified)
+            const tabs = document.querySelectorAll('.faq-tab');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+                    // In a real app, this would filter the FAQs below
+                });
+            });
+        });
+    </script>
+</body>
+</html>

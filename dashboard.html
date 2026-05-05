@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - GovProp</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme-override.css">
+    <link rel="stylesheet" href="dashboard.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="dashboard-body">
+
+    <!-- Accessibility Top Bar -->
+    <div class="access-top-bar">
+        <div class="container access-container">
+            <a href="#main-content" class="skip-link">Skip to main content</a>
+            <div class="access-tools">
+                <button class="access-btn"><i class="ph ph-text-t"></i> A+</button>
+                <button class="access-btn"><i class="ph ph-text-t" style="font-size:0.8em"></i> A-</button>
+                <select class="lang-toggle">
+                    <option>English</option>
+                    <option>Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar dashboard-nav" id="main-nav">
+        <div class="nav-container dash-nav-container">
+            <div class="logo">
+                <i class="ph ph-buildings"></i>
+                <span>GovProp</span>
+            </div>
+            <ul class="nav-links dash-links">
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="journey.html">Start Journey</a></li>
+                <li><a href="documents.html">My Documents</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="support.html">Help & Support</a></li>
+            </ul>
+            <div class="nav-profile">
+                <div class="nav-search">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search portal...">
+                </div>
+                <a href="profile.html" class="profile-btn">
+                    <img src="https://ui-avatars.com/api/?name=Citizen+User&background=112240&color=d69e2e" alt="Profile" class="avatar">
+                    <span>My Profile</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Dashboard Container -->
+    <main class="dashboard-container">
+
+        <!-- 2. Header Section -->
+        <header class="dash-header">
+            <div class="dash-welcome">
+                <h1>Welcome back, Citizen</h1>
+                <p>Manage your real estate applications, track your progress, and access official support all in one secure place.</p>
+            </div>
+            <div class="dash-date">
+                <i class="ph ph-calendar-blank"></i>
+                <span id="current-date">October 24, 2026</span>
+            </div>
+        </header>
+
+        <!-- 3. Feature Section (Overview) -->
+        <section class="dash-section overview">
+            <h2 class="section-title">Overview</h2>
+            <div class="overview-grid">
+                <div class="dash-stat-card">
+                    <div class="stat-icon bg-blue"><i class="ph ph-file-text"></i></div>
+                    <div class="stat-info">
+                        <h3>3</h3>
+                        <p>Active Applications</p>
+                    </div>
+                </div>
+                <div class="dash-stat-card">
+                    <div class="stat-icon bg-gold"><i class="ph ph-clock-counter-clockwise"></i></div>
+                    <div class="stat-info">
+                        <h3>2 Hrs Ago</h3>
+                        <p>Recent Activity</p>
+                    </div>
+                </div>
+                <div class="dash-stat-card">
+                    <div class="stat-icon bg-green"><i class="ph ph-check-circle"></i></div>
+                    <div class="stat-info">
+                        <h3>1</h3>
+                        <p>Cleared Status</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Features List Section (My Applications) -->
+        <section class="dash-section my-applications">
+            <h2 class="section-title">My Applications</h2>
+            <div class="app-list">
+                <!-- Purchase App -->
+                <div class="app-card">
+                    <div class="app-header">
+                        <div class="app-type type-purchase">
+                            <i class="ph ph-house-line"></i> Purchase Registration
+                        </div>
+                        <div class="app-status status-in-progress">In Progress</div>
+                    </div>
+                    <div class="app-body">
+                        <h4>Apartment 4B, Metro Heights</h4>
+                        <p>Ref ID: PUR-8894-2026</p>
+                    </div>
+                    <div class="app-footer">
+                        <span class="last-updated">Updated: Yesterday</span>
+                        <button class="btn btn-primary btn-sm">Continue <i class="ph ph-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Sale App -->
+                <div class="app-card">
+                    <div class="app-header">
+                        <div class="app-type type-sale">
+                            <i class="ph ph-hand-coins"></i> Sale Registration
+                        </div>
+                        <div class="app-status status-pending">Action Required</div>
+                    </div>
+                    <div class="app-body">
+                        <h4>Villa 12, Palm Grove</h4>
+                        <p>Ref ID: SAL-3321-2026</p>
+                    </div>
+                    <div class="app-footer">
+                        <span class="last-updated text-warning">Pending: Buyer Verification</span>
+                        <button class="btn btn-primary btn-sm">Continue <i class="ph ph-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Rental App -->
+                <div class="app-card">
+                    <div class="app-header">
+                        <div class="app-type type-rent">
+                            <i class="ph ph-keys"></i> Rental Registration
+                        </div>
+                        <div class="app-status status-approved">Approved</div>
+                    </div>
+                    <div class="app-body">
+                        <h4>Studio 5, Downtown Lofts</h4>
+                        <p>Ref ID: RNT-1102-2026</p>
+                    </div>
+                    <div class="app-footer">
+                        <span class="last-updated">Completed: Oct 10, 2026</span>
+                        <button class="btn btn-outline btn-sm">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Timeline Section (Progress Tracker) -->
+        <section class="dash-section progress-tracker">
+            <h2 class="section-title">Application Progress</h2>
+            <div class="tracker-card">
+                <div class="tracker-header">
+                    <h4>Purchase: Apartment 4B, Metro Heights</h4>
+                    <span class="tracker-percentage">50% Complete</span>
+                </div>
+                <div class="timeline-container">
+                    <div class="timeline-step completed">
+                        <div class="step-icon"><i class="ph ph-check"></i></div>
+                        <div class="step-text">Initiation</div>
+                    </div>
+                    <div class="timeline-line completed"></div>
+                    <div class="timeline-step completed">
+                        <div class="step-icon"><i class="ph ph-check"></i></div>
+                        <div class="step-text">Identity Verified</div>
+                    </div>
+                    <div class="timeline-line partial"></div>
+                    <div class="timeline-step active">
+                        <div class="step-icon"><i class="ph ph-spinner-gap"></i></div>
+                        <div class="step-text">Legal Review</div>
+                    </div>
+                    <div class="timeline-line"></div>
+                    <div class="timeline-step">
+                        <div class="step-icon">4</div>
+                        <div class="step-text">Tax Clearance</div>
+                    </div>
+                    <div class="timeline-line"></div>
+                    <div class="timeline-step">
+                        <div class="step-icon">5</div>
+                        <div class="step-text">Completion</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Features List Section (Pending Actions) -->
+        <section class="dash-section pending-actions">
+            <div class="section-header-row">
+                <h2 class="section-title">Pending Actions</h2>
+                <span class="badge-count">2 Tasks</span>
+            </div>
+            <ul class="action-list">
+                <li class="action-item alert-warning">
+                    <div class="action-icon"><i class="ph ph-file-arrow-up"></i></div>
+                    <div class="action-content">
+                        <h4>Upload Property Deed</h4>
+                        <p>Required for Sale Registration (Villa 12, Palm Grove).</p>
+                    </div>
+                    <button class="btn btn-primary btn-sm">Upload Now</button>
+                </li>
+                <li class="action-item alert-info">
+                    <div class="action-icon"><i class="ph ph-credit-card"></i></div>
+                    <div class="action-content">
+                        <h4>Pay Assessment Fee</h4>
+                        <p>Stamp duty payment pending for Purchase Registration.</p>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Pay $450</button>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 7. Features List Section (Quick Access) -->
+        <section class="dash-section quick-access">
+            <h2 class="section-title">Quick Access</h2>
+            <div class="quick-grid">
+                <a href="journey.html" class="quick-card highlight">
+                    <i class="ph ph-paper-plane-right"></i>
+                    <h4>Continue Journey</h4>
+                    <p>Resume your latest draft</p>
+                </a>
+                <a href="#" class="quick-card">
+                    <i class="ph ph-folder-open"></i>
+                    <h4>Important Documents</h4>
+                    <p>Access your vault</p>
+                </a>
+                <a href="#" class="quick-card">
+                    <i class="ph ph-calculator"></i>
+                    <h4>Tax Calculator</h4>
+                    <p>Estimate property fees</p>
+                </a>
+                <a href="#" class="quick-card">
+                    <i class="ph ph-gavel"></i>
+                    <h4>Legal Framework</h4>
+                    <p>Read property laws</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- 8. Features List Section (Notifications) -->
+        <section class="dash-section notifications">
+            <h2 class="section-title">Recent Notifications</h2>
+            <div class="notification-list">
+                <div class="notification-item unread">
+                    <div class="notif-dot"></div>
+                    <div class="notif-content">
+                        <p><strong>System Update:</strong> New regulations for rental agreements have been published.</p>
+                        <span class="notif-time">Today, 09:30 AM</span>
+                    </div>
+                </div>
+                <div class="notification-item unread">
+                    <div class="notif-dot"></div>
+                    <div class="notif-content">
+                        <p><strong>Verification Complete:</strong> Your identity document has been verified successfully.</p>
+                        <span class="notif-time">Yesterday, 14:15 PM</span>
+                    </div>
+                </div>
+                <div class="notification-item">
+                    <div class="notif-dot read"></div>
+                    <div class="notif-content">
+                        <p><strong>Welcome:</strong> You have successfully registered on the GovProp platform.</p>
+                        <span class="notif-time">Oct 20, 2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Features List Section (Help Shortcut) -->
+        <section class="dash-section help-shortcut">
+            <div class="help-banner">
+                <div class="help-content">
+                    <h2>Need Immediate Assistance?</h2>
+                    <p>Our official legal advisors and support staff are available to guide you through any complex transaction queries.</p>
+                </div>
+                <div class="help-actions">
+                    <a href="#" class="btn btn-glass btn-large"><i class="ph ph-chat-circle-dots"></i> Live Chat Support</a>
+                    <a href="#" class="btn btn-outline btn-large"><i class="ph ph-phone-call"></i> Request Call Back</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="footer">
+        <div class="container dash-footer-container">
+            <div class="footer-bottom">
+                <div class="logo small-logo">
+                    <i class="ph ph-buildings"></i>
+                    <span>GovProp Dashboard</span>
+                </div>
+                <p>&copy; 2026 Government Property Authority. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Accessibility -->
+    <button class="floating-access" title="Accessibility Menu"><i class="ph ph-person"></i></button>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

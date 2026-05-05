@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community - GovProp</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme-override.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="community.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="dashboard-body">
+
+    <!-- Accessibility Top Bar -->
+    <div class="access-top-bar">
+        <div class="container access-container">
+            <a href="#main-content" class="skip-link">Skip to main content</a>
+            <div class="access-tools">
+                <button class="access-btn"><i class="ph ph-text-t"></i> A+</button>
+                <button class="access-btn"><i class="ph ph-text-t" style="font-size:0.8em"></i> A-</button>
+                <select class="lang-toggle">
+                    <option>English</option>
+                    <option>Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar dashboard-nav" id="main-nav">
+        <div class="nav-container dash-nav-container">
+            <div class="logo">
+                <i class="ph ph-buildings"></i>
+                <span>GovProp</span>
+            </div>
+            <ul class="nav-links dash-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="journey.html">Start Journey</a></li>
+                <li><a href="documents.html">My Documents</a></li>
+                <li><a href="community.html" class="active">Community</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="support.html">Help & Support</a></li>
+            </ul>
+            <div class="nav-profile">
+                <div class="nav-search">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search portal...">
+                </div>
+                <a href="profile.html" class="profile-btn">
+                    <img src="https://ui-avatars.com/api/?name=Citizen+User&background=112240&color=d69e2e" alt="Profile" class="avatar">
+                    <span>My Profile</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-container community-container">
+
+        <!-- 2. Header Section -->
+        <header class="dash-header community-header">
+            <div class="dash-welcome">
+                <h1>GovProp Citizen Community</h1>
+                <p>A dedicated space to ask questions, share experiences, and get support throughout your real estate transactions. Connect with fellow citizens and verified experts.</p>
+            </div>
+            <div class="header-action">
+                <button class="btn btn-primary btn-large"><i class="ph ph-plus"></i> Ask a Question</button>
+            </div>
+        </header>
+
+        <!-- 3. Features List Section (Quick Links) -->
+        <section class="dash-section quick-links-section">
+            <h2 class="sr-only">Community Quick Links</h2>
+            <div class="community-quick-grid">
+                <a href="#forum" class="cq-card">
+                    <i class="ph ph-chats-circle text-blue"></i>
+                    <span>Discussion Forum</span>
+                </a>
+                <a href="#popular" class="cq-card">
+                    <i class="ph ph-fire text-orange"></i>
+                    <span>Popular Questions</span>
+                </a>
+                <a href="#experts" class="cq-card">
+                    <i class="ph ph-certificate text-gold"></i>
+                    <span>Expert Answers</span>
+                </a>
+                <a href="#my-activity" class="cq-card">
+                    <i class="ph ph-user-circle text-green"></i>
+                    <span>My Activity</span>
+                </a>
+                <a href="#guidelines" class="cq-card">
+                    <i class="ph ph-shield-check text-muted"></i>
+                    <span>Guidelines & Safety</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- 4. Feature Section (Discussion Forum) -->
+        <section class="dash-section discussion-forum" id="forum">
+            <div class="section-header-row">
+                <h2 class="section-title">Discussion Forum</h2>
+                <div class="search-bar">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search discussions...">
+                </div>
+            </div>
+            
+            <div class="forum-layout">
+                <div class="forum-sidebar">
+                    <h3>Categories</h3>
+                    <ul class="category-filters">
+                        <li><a href="#" class="active"><i class="ph ph-squares-four"></i> All Topics</a></li>
+                        <li><a href="#"><i class="ph ph-house-line text-blue"></i> Purchase</a></li>
+                        <li><a href="#"><i class="ph ph-hand-coins text-gold"></i> Sale</a></li>
+                        <li><a href="#"><i class="ph ph-keys text-green"></i> Rental</a></li>
+                        <li><a href="#"><i class="ph ph-files"></i> Docs & Registration</a></li>
+                        <li><a href="#"><i class="ph ph-warning-circle text-orange"></i> Issues & Disputes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="forum-content">
+                    <div class="forum-threads">
+                        <!-- Thread 1 -->
+                        <div class="thread-card">
+                            <div class="thread-stats">
+                                <div class="stat-box"><span>14</span><small>Replies</small></div>
+                                <div class="stat-box"><span>205</span><small>Views</small></div>
+                            </div>
+                            <div class="thread-details">
+                                <div class="thread-tags">
+                                    <span class="tag tag-purchase">Purchase</span>
+                                    <span class="tag tag-docs">Docs</span>
+                                </div>
+                                <h3><a href="#">Clarification needed on Stamp Duty calculation for inherited property</a></h3>
+                                <p class="thread-meta">Started by <strong>Sarah M.</strong> • 2 hours ago</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Thread 2 -->
+                        <div class="thread-card">
+                            <div class="thread-stats">
+                                <div class="stat-box"><span>3</span><small>Replies</small></div>
+                                <div class="stat-box"><span>89</span><small>Views</small></div>
+                            </div>
+                            <div class="thread-details">
+                                <div class="thread-tags">
+                                    <span class="tag tag-rental">Rental</span>
+                                </div>
+                                <h3><a href="#">What happens if the landlord refuses to sign the digital agreement?</a></h3>
+                                <p class="thread-meta">Started by <strong>David K.</strong> • 5 hours ago</p>
+                            </div>
+                        </div>
+
+                        <!-- Thread 3 -->
+                        <div class="thread-card">
+                            <div class="thread-stats">
+                                <div class="stat-box highlight"><span>✓</span><small>Solved</small></div>
+                                <div class="stat-box"><span>456</span><small>Views</small></div>
+                            </div>
+                            <div class="thread-details">
+                                <div class="thread-tags">
+                                    <span class="tag tag-sale">Sale</span>
+                                </div>
+                                <h3><a href="#">Timeline for tax clearance certificate generation</a></h3>
+                                <p class="thread-meta">Started by <strong>Michael T.</strong> • 1 day ago</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline w-full mt-md">Load More Discussions</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Features List Section (Popular Questions) -->
+        <section class="dash-section popular-questions" id="popular">
+            <h2 class="section-title"><i class="ph ph-fire text-orange"></i> Trending / Popular Questions</h2>
+            <div class="popular-grid">
+                <a href="#" class="popular-card">
+                    <div class="pc-rank">#1</div>
+                    <div class="pc-content">
+                        <h4>How do I reset my portal password?</h4>
+                        <p>54 replies • 1.2k views</p>
+                    </div>
+                </a>
+                <a href="#" class="popular-card">
+                    <div class="pc-rank">#2</div>
+                    <div class="pc-content">
+                        <h4>Uploading documents fails on Step 3</h4>
+                        <p>32 replies • 850 views</p>
+                    </div>
+                </a>
+                <a href="#" class="popular-card">
+                    <div class="pc-rank">#3</div>
+                    <div class="pc-content">
+                        <h4>Difference between Joint Tenancy and Tenants in Common</h4>
+                        <p>89 replies • 3.4k views</p>
+                    </div>
+                </a>
+                <a href="#" class="popular-card">
+                    <div class="pc-rank">#4</div>
+                    <div class="pc-content">
+                        <h4>Average processing time for South District</h4>
+                        <p>21 replies • 620 views</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 6. Feature Section (Expert Answers) -->
+        <section class="dash-section expert-answers" id="experts">
+            <h2 class="section-title"><i class="ph ph-certificate text-gold"></i> Highlighted Expert Answers</h2>
+            <p class="mb-md text-muted">Answers provided directly by verified government clerks and legal advisors.</p>
+            
+            <div class="expert-list">
+                <div class="expert-card">
+                    <div class="expert-header">
+                        <img src="https://ui-avatars.com/api/?name=Official+Dept&background=1a365d&color=fff" alt="Expert" class="expert-avatar">
+                        <div>
+                            <h4>GovProp Legal Desk</h4>
+                            <span class="expert-badge"><i class="ph ph-seal-check"></i> Verified Official</span>
+                        </div>
+                    </div>
+                    <div class="expert-content">
+                        <p class="question-quote">"Does a Power of Attorney drafted overseas need to be locally notarized?"</p>
+                        <p class="answer-text"><strong>Answer:</strong> Yes. Any Power of Attorney executed outside the country must be authenticated by the local embassy/consulate and then registered locally before it can be used on the GovProp portal for property transactions.</p>
+                    </div>
+                </div>
+                
+                <div class="expert-card">
+                    <div class="expert-header">
+                        <img src="https://ui-avatars.com/api/?name=Tax+Advisor&background=1a365d&color=fff" alt="Expert" class="expert-avatar">
+                        <div>
+                            <h4>Revenue Department</h4>
+                            <span class="expert-badge"><i class="ph ph-seal-check"></i> Verified Official</span>
+                        </div>
+                    </div>
+                    <div class="expert-content">
+                        <p class="question-quote">"Are first-time home buyers exempt from the 2% registration fee?"</p>
+                        <p class="answer-text"><strong>Answer:</strong> First-time buyers receive a 50% waiver on the primary registration fee if the property value is under the threshold. You must attach the 'First-Time Buyer Declaration' form during the document submission phase.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Feature Section (My Activity) -->
+        <section class="dash-section my-activity" id="my-activity">
+            <h2 class="section-title">My Activity History</h2>
+            <div class="activity-layout">
+                <div class="activity-summary">
+                    <div class="summary-stat">
+                        <h3>12</h3>
+                        <span>Questions Asked</span>
+                    </div>
+                    <div class="summary-stat">
+                        <h3>5</h3>
+                        <span>Answers Given</span>
+                    </div>
+                    <div class="summary-stat">
+                        <h3>3</h3>
+                        <span>Accepted Solutions</span>
+                    </div>
+                </div>
+                <div class="activity-timeline">
+                    <div class="act-item">
+                        <div class="act-icon bg-blue"><i class="ph ph-question"></i></div>
+                        <div class="act-details">
+                            <p>You asked <strong>"Can I pay stamp duty via bank transfer?"</strong></p>
+                            <span class="act-time">3 days ago</span>
+                        </div>
+                    </div>
+                    <div class="act-item">
+                        <div class="act-icon bg-green"><i class="ph ph-check"></i></div>
+                        <div class="act-details">
+                            <p>You marked an answer as <strong>Accepted Solution</strong></p>
+                            <span class="act-time">1 week ago</span>
+                        </div>
+                    </div>
+                    <div class="act-item">
+                        <div class="act-icon bg-purple"><i class="ph ph-chat-text"></i></div>
+                        <div class="act-details">
+                            <p>You replied to <strong>"Renting out a commercial space"</strong></p>
+                            <span class="act-time">2 weeks ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Feature Section (Guidelines & Safety) -->
+        <section class="dash-section guidelines-safety" id="guidelines">
+            <h2 class="section-title"><i class="ph ph-shield-warning"></i> Community Guidelines & Safety</h2>
+            <div class="guidelines-content">
+                <div class="gl-text">
+                    <h3>Code of Conduct</h3>
+                    <ul>
+                        <li><i class="ph ph-check text-green"></i> <strong>Be Respectful:</strong> Treat fellow citizens and officials with courtesy. Harassment or abusive language will result in an immediate ban.</li>
+                        <li><i class="ph ph-check text-green"></i> <strong>Stay on Topic:</strong> Keep discussions strictly related to property transactions, portal usage, and official procedures.</li>
+                        <li><i class="ph ph-x text-danger"></i> <strong>No Advertising:</strong> Do not use the forum to advertise real estate listings, brokering services, or external businesses.</li>
+                    </ul>
+                </div>
+                <div class="gl-alert alert-warning">
+                    <h3><i class="ph ph-lock-key"></i> Safety Tip: Protect Your Privacy</h3>
+                    <p>Never share sensitive personal information (like your full National ID number, bank details, or exact home address) in the public forum. Government officials will <strong>never</strong> ask for your password or payment via public comments.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 9. Footer -->
+    <footer class="footer">
+        <div class="container dash-footer-container">
+            <div class="footer-bottom">
+                <div class="logo small-logo">
+                    <i class="ph ph-buildings"></i>
+                    <span>GovProp Community</span>
+                </div>
+                <p>&copy; 2026 Government Property Authority. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Community Rules</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Accessibility -->
+    <button class="floating-access" title="Accessibility Menu"><i class="ph ph-person"></i></button>
+</body>
+</html>

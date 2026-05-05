@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - GovProp</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme-override.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="profile.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="dashboard-body">
+
+    <!-- Accessibility Top Bar -->
+    <div class="access-top-bar">
+        <div class="container access-container">
+            <a href="#main-content" class="skip-link">Skip to main content</a>
+            <div class="access-tools">
+                <button class="access-btn"><i class="ph ph-text-t"></i> A+</button>
+                <button class="access-btn"><i class="ph ph-text-t" style="font-size:0.8em"></i> A-</button>
+                <select class="lang-toggle">
+                    <option>English</option>
+                    <option>Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar dashboard-nav" id="main-nav">
+        <div class="nav-container dash-nav-container">
+            <div class="logo">
+                <i class="ph ph-buildings"></i>
+                <span>GovProp</span>
+            </div>
+            <ul class="nav-links dash-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="journey.html">Start Journey</a></li>
+                <li><a href="documents.html">My Documents</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="support.html">Help & Support</a></li>
+            </ul>
+            <div class="nav-profile">
+                <div class="nav-search">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search portal...">
+                </div>
+                <a href="profile.html" class="profile-btn active-profile">
+                    <img src="https://ui-avatars.com/api/?name=Citizen+User&background=112240&color=d69e2e" alt="Profile" class="avatar">
+                    <span>My Profile</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-container profile-container">
+
+        <!-- 2. Header Section -->
+        <header class="dash-header profile-header">
+            <div class="profile-welcome-layout">
+                <div class="profile-hero-avatar">
+                    <img src="https://ui-avatars.com/api/?name=Citizen+User&background=d69e2e&color=0a192f&size=128" alt="Large Profile" class="hero-avatar">
+                    <button class="edit-avatar-btn" title="Change Avatar"><i class="ph ph-camera"></i></button>
+                </div>
+                <div class="dash-welcome">
+                    <h1>Citizen User</h1>
+                    <p>Manage your official identity records, secure account settings, and overview your complete real estate history with the government.</p>
+                    <div class="verification-badge">
+                        <i class="ph-fill ph-seal-check text-gold"></i> Identity Verified
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="profile-grid-layout">
+            <div class="profile-main-column">
+                
+                <!-- 3. Feature Section (Personal Details) -->
+                <section class="dash-section personal-details">
+                    <div class="section-header-row">
+                        <h2 class="section-title">Personal Details</h2>
+                        <button class="btn btn-outline btn-sm"><i class="ph ph-pencil-simple"></i> Edit Details</button>
+                    </div>
+                    <div class="details-grid">
+                        <div class="detail-item">
+                            <label>Full Legal Name</label>
+                            <p>Citizen User</p>
+                        </div>
+                        <div class="detail-item">
+                            <label>National ID Number</label>
+                            <p>XXX-XX-8942</p>
+                        </div>
+                        <div class="detail-item">
+                            <label>Date of Birth</label>
+                            <p>May 14, 1985</p>
+                        </div>
+                        <div class="detail-item">
+                            <label>Citizenship Status</label>
+                            <p>Resident Citizen</p>
+                        </div>
+                        <div class="detail-item full-width">
+                            <label>Registered Email Address</label>
+                            <p>citizen.user@example.com <span class="verified-tag">Verified</span></p>
+                        </div>
+                        <div class="detail-item">
+                            <label>Primary Phone</label>
+                            <p>+1 (555) 019-8372</p>
+                        </div>
+                        <div class="detail-item">
+                            <label>Residential Address</label>
+                            <p>42 Liberty Avenue, North District</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. Feature Section (Application History) -->
+                <section class="dash-section application-history">
+                    <div class="section-header-row">
+                        <h2 class="section-title">Application History</h2>
+                        <a href="dashboard.html" class="btn btn-outline btn-sm">View Full Dashboard</a>
+                    </div>
+                    <div class="history-timeline">
+                        <div class="history-item">
+                            <div class="hi-icon bg-blue"><i class="ph ph-house-line"></i></div>
+                            <div class="hi-content">
+                                <h4>Purchase Registration Initiated</h4>
+                                <p>Apartment 4B, Metro Heights (Ref: PUR-8894-2026)</p>
+                                <span class="hi-date">Oct 12, 2026</span>
+                            </div>
+                            <div class="hi-status text-blue">In Progress</div>
+                        </div>
+                        <div class="history-item">
+                            <div class="hi-icon bg-green"><i class="ph ph-check-circle"></i></div>
+                            <div class="hi-content">
+                                <h4>Rental Agreement Approved</h4>
+                                <p>Studio 5, Downtown Lofts (Ref: RNT-1102-2026)</p>
+                                <span class="hi-date">Oct 10, 2026</span>
+                            </div>
+                            <div class="hi-status text-green">Completed</div>
+                        </div>
+                        <div class="history-item">
+                            <div class="hi-icon bg-gold"><i class="ph ph-hand-coins"></i></div>
+                            <div class="hi-content">
+                                <h4>Sale Registration Submitted</h4>
+                                <p>Villa 12, Palm Grove (Ref: SAL-3321-2026)</p>
+                                <span class="hi-date">Sep 28, 2026</span>
+                            </div>
+                            <div class="hi-status text-orange">Action Req.</div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <div class="profile-side-column">
+                
+                <!-- 4. Feature Section (Saved Information) -->
+                <section class="dash-section saved-info">
+                    <h2 class="section-title">Saved Information</h2>
+                    <ul class="saved-list">
+                        <li>
+                            <i class="ph ph-bookmark-simple text-blue"></i>
+                            <div class="saved-content">
+                                <h4>Inheritance Tax Guide</h4>
+                                <span>Bookmarked Resource</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="ph ph-calculator text-green"></i>
+                            <div class="saved-content">
+                                <h4>Metro Heights Estimate</h4>
+                                <span>Saved Calculator Result</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="ph ph-buildings text-gold"></i>
+                            <div class="saved-content">
+                                <h4>Commercial Zoning Map</h4>
+                                <span>Favorite Document</span>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- 5. Feature Section (Linked Documents) -->
+                <section class="dash-section linked-documents">
+                    <div class="section-header-row">
+                        <h2 class="section-title">Linked Documents</h2>
+                        <a href="documents.html" class="btn-text">Manage</a>
+                    </div>
+                    <div class="doc-mini-list">
+                        <div class="doc-mini">
+                            <i class="ph ph-identification-card text-blue"></i>
+                            <div class="doc-mini-info">
+                                <h4>National ID Card</h4>
+                                <span>Verified</span>
+                            </div>
+                        </div>
+                        <div class="doc-mini">
+                            <i class="ph ph-file-text text-green"></i>
+                            <div class="doc-mini-info">
+                                <h4>Proof of Address</h4>
+                                <span>Verified</span>
+                            </div>
+                        </div>
+                        <div class="doc-mini">
+                            <i class="ph ph-bank text-gold"></i>
+                            <div class="doc-mini-info">
+                                <h4>Bank Statement</h4>
+                                <span>Pending Review</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- 7. Features List Section (Settings & Preferences) -->
+        <section class="dash-section settings-preferences">
+            <h2 class="section-title">Settings & Preferences</h2>
+            <div class="settings-grid">
+                
+                <div class="setting-group">
+                    <div class="sg-header">
+                        <i class="ph ph-bell"></i>
+                        <h3>Notifications</h3>
+                    </div>
+                    <div class="sg-options">
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked>
+                            <span class="slider round"></span>
+                            <span class="toggle-label">Email Alerts for Application Updates</span>
+                        </label>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked>
+                            <span class="slider round"></span>
+                            <span class="toggle-label">SMS Alerts for Urgent Actions</span>
+                        </label>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="slider round"></span>
+                            <span class="toggle-label">Marketing & Policy Newsletters</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="setting-group">
+                    <div class="sg-header">
+                        <i class="ph ph-shield-check"></i>
+                        <h3>Privacy & Security</h3>
+                    </div>
+                    <div class="sg-options">
+                        <button class="btn btn-outline w-full mb-sm text-left"><i class="ph ph-key"></i> Change Password</button>
+                        <button class="btn btn-outline w-full mb-sm text-left"><i class="ph ph-device-mobile"></i> Manage Two-Factor Auth (2FA)</button>
+                        <button class="btn btn-outline w-full text-left"><i class="ph ph-clock-counter-clockwise"></i> View Login History</button>
+                    </div>
+                </div>
+
+                <div class="setting-group">
+                    <div class="sg-header">
+                        <i class="ph ph-globe"></i>
+                        <h3>System Preferences</h3>
+                    </div>
+                    <div class="sg-options">
+                        <div class="pref-item">
+                            <label>Display Language</label>
+                            <select class="form-control">
+                                <option>English (US)</option>
+                                <option>Spanish (ES)</option>
+                                <option>French (FR)</option>
+                            </select>
+                        </div>
+                        <div class="pref-item mt-md">
+                            <label>Date Format</label>
+                            <select class="form-control">
+                                <option>MM/DD/YYYY</option>
+                                <option>DD/MM/YYYY</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="settings-actions mt-lg">
+                <button class="btn btn-danger btn-outline"><i class="ph ph-sign-out"></i> Log Out</button>
+                <button class="btn btn-primary">Save Changes</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="footer">
+        <div class="container dash-footer-container">
+            <div class="footer-bottom">
+                <div class="logo small-logo">
+                    <i class="ph ph-buildings"></i>
+                    <span>GovProp Profile</span>
+                </div>
+                <p>&copy; 2026 Government Property Authority. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Citizen Data Rights</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Accessibility -->
+    <button class="floating-access" title="Accessibility Menu"><i class="ph ph-person"></i></button>
+</body>
+</html>

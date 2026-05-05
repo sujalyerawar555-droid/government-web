@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start Journey - GovProp</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme-override.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="journey.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="dashboard-body">
+
+    <!-- Accessibility Top Bar -->
+    <div class="access-top-bar">
+        <div class="container access-container">
+            <a href="#main-content" class="skip-link">Skip to main content</a>
+            <div class="access-tools">
+                <button class="access-btn"><i class="ph ph-text-t"></i> A+</button>
+                <button class="access-btn"><i class="ph ph-text-t" style="font-size:0.8em"></i> A-</button>
+                <select class="lang-toggle">
+                    <option>English</option>
+                    <option>Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar dashboard-nav" id="main-nav">
+        <div class="nav-container dash-nav-container">
+            <div class="logo">
+                <i class="ph ph-buildings"></i>
+                <span>GovProp</span>
+            </div>
+            <ul class="nav-links dash-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="journey.html" class="active">Start Journey</a></li>
+                <li><a href="documents.html">My Documents</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="support.html">Help & Support</a></li>
+            </ul>
+            <div class="nav-profile">
+                <div class="nav-search">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search portal...">
+                </div>
+                <a href="profile.html" class="profile-btn">
+                    <img src="https://ui-avatars.com/api/?name=Citizen+User&background=112240&color=d69e2e" alt="Profile" class="avatar">
+                    <span>My Profile</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-container journey-container">
+
+        <!-- 2. Header Section -->
+        <header class="dash-header journey-header">
+            <div class="dash-welcome">
+                <h1>Initiate Your Real Estate Journey</h1>
+                <p>Welcome to the official portal for starting a new property transaction. Select your path below, provide the required details, and let us guide you securely through the legal process.</p>
+            </div>
+        </header>
+
+        <!-- 3. Features List Section (Transaction Options) -->
+        <section class="dash-section transaction-options">
+            <h2 class="section-title">Select Transaction Type</h2>
+            <div class="options-grid">
+                <label class="option-card">
+                    <input type="radio" name="transaction_type" value="purchase" checked>
+                    <div class="option-content">
+                        <div class="option-icon type-purchase"><i class="ph ph-house-line"></i></div>
+                        <h3>Register Property Purchase</h3>
+                        <p>Officially record a newly acquired property in your name.</p>
+                        <div class="radio-indicator"></div>
+                    </div>
+                </label>
+                <label class="option-card">
+                    <input type="radio" name="transaction_type" value="sale">
+                    <div class="option-content">
+                        <div class="option-icon type-sale"><i class="ph ph-hand-coins"></i></div>
+                        <h3>Register Property Sale</h3>
+                        <p>Legally transfer ownership of your property to a buyer.</p>
+                        <div class="radio-indicator"></div>
+                    </div>
+                </label>
+                <label class="option-card">
+                    <input type="radio" name="transaction_type" value="rent">
+                    <div class="option-content">
+                        <div class="option-icon type-rent"><i class="ph ph-keys"></i></div>
+                        <h3>Register Property Rental</h3>
+                        <p>Create a legally binding and government-approved lease agreement.</p>
+                        <div class="radio-indicator"></div>
+                    </div>
+                </label>
+            </div>
+        </section>
+
+        <!-- 4. CTA Form Section (Applicant Details Form) -->
+        <section class="dash-section applicant-form">
+            <h2 class="section-title">Initial Property Details</h2>
+            <form class="journey-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="location">Property Location / Jurisdiction</label>
+                        <div class="input-with-icon">
+                            <i class="ph ph-map-pin"></i>
+                            <select id="location" class="form-control">
+                                <option value="" disabled selected>Select district or region</option>
+                                <option value="north">North District</option>
+                                <option value="south">South District</option>
+                                <option value="east">East Region</option>
+                                <option value="west">West Region</option>
+                                <option value="central">Central Metropolis</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="property-type">Property Type</label>
+                        <div class="input-with-icon">
+                            <i class="ph ph-buildings"></i>
+                            <select id="property-type" class="form-control">
+                                <option value="" disabled selected>Select property type</option>
+                                <option value="residential-apt">Residential - Apartment</option>
+                                <option value="residential-house">Residential - Independent House</option>
+                                <option value="commercial-office">Commercial - Office Space</option>
+                                <option value="commercial-retail">Commercial - Retail</option>
+                                <option value="land">Vacant Land</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="property-value">Estimated Value / Transaction Amount</label>
+                        <div class="input-with-icon">
+                            <i class="ph ph-currency-dollar"></i>
+                            <input type="number" id="property-value" class="form-control" placeholder="e.g. 500000">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ownership">Expected Ownership Structure</label>
+                        <div class="input-with-icon">
+                            <i class="ph ph-users"></i>
+                            <select id="ownership" class="form-control">
+                                <option value="sole">Sole Ownership</option>
+                                <option value="joint">Joint Ownership</option>
+                                <option value="corporate">Corporate Entity</option>
+                                <option value="trust">Trust</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-actions mt-lg">
+                    <button type="button" class="btn btn-primary btn-large w-full">Save & Continue</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- 5. How It Works Section (Process Overview) -->
+        <section class="dash-section process-overview">
+            <h2 class="section-title">Process & Timeline Overview</h2>
+            <div class="overview-cards">
+                <div class="info-card">
+                    <div class="info-icon"><i class="ph ph-steps"></i></div>
+                    <h4>The Steps</h4>
+                    <p>Submission, Document Verification, Legal Review, Payment of Duties, Final Registration.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="ph ph-scales"></i></div>
+                    <h4>Legal Requirements</h4>
+                    <p>Valid citizen ID, verified property title, tax clearance certificate, and standardized contracts.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="ph ph-calculator"></i></div>
+                    <h4>Fees & Duties</h4>
+                    <p>Calculated dynamically based on property type, value, and selected location jurisdiction.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="ph ph-hourglass-high"></i></div>
+                    <h4>Est. Timeline</h4>
+                    <p>Typical transaction processing takes between <strong>7 to 14 business days</strong> upon full submission.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Features List Section (Document Submission) -->
+        <section class="dash-section document-submission">
+            <h2 class="section-title">Required Documents</h2>
+            <div class="doc-layout">
+                <div class="doc-checklist">
+                    <h3>Document Checklist</h3>
+                    <p class="text-sm text-muted mb-md">Status tracking updates automatically upon review.</p>
+                    <ul class="checklist">
+                        <li class="checklist-item">
+                            <i class="ph ph-circle text-muted"></i>
+                            <span>National Identity Card</span>
+                        </li>
+                        <li class="checklist-item">
+                            <i class="ph ph-circle text-muted"></i>
+                            <span>Previous Property Deed (if applicable)</span>
+                        </li>
+                        <li class="checklist-item">
+                            <i class="ph ph-circle text-muted"></i>
+                            <span>Recent Tax Clearance Certificate</span>
+                        </li>
+                        <li class="checklist-item">
+                            <i class="ph ph-circle text-muted"></i>
+                            <span>Signed Sale/Rental Agreement Draft</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="doc-upload-area">
+                    <div class="upload-zone">
+                        <i class="ph ph-cloud-arrow-up"></i>
+                        <h4>Drag and drop documents here</h4>
+                        <p>or click to browse your files</p>
+                        <span class="upload-formats">Supported: PDF, JPG, PNG (Max 10MB)</span>
+                        <input type="file" id="file-upload" class="file-input" multiple>
+                        <button class="btn btn-outline btn-sm mt-md">Browse Files</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Features List Section (Verification Process) -->
+        <section class="dash-section verification-process">
+            <h2 class="section-title">Backend Verification Process</h2>
+            <div class="verification-grid">
+                <div class="verif-step">
+                    <div class="verif-number">1</div>
+                    <h4>Property Verification</h4>
+                    <p>Cross-referencing your submission against the National Land Registry to confirm exact boundaries, outstanding disputes, and accurate dimensions.</p>
+                </div>
+                <div class="verif-step">
+                    <div class="verif-number">2</div>
+                    <h4>Legal Validation</h4>
+                    <p>Certified government clerks review the submitted contracts for compliance with national laws to protect your rights.</p>
+                </div>
+                <div class="verif-step">
+                    <div class="verif-number">3</div>
+                    <h4>Authority Approval</h4>
+                    <p>Once cleared, the application receives a digital seal of approval from the regional property authority, making the transaction legally binding.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Features List Section (Application Tracking) -->
+        <section class="dash-section application-tracking">
+            <h2 class="section-title">Your Journey Tracker</h2>
+            <p class="mb-md">This tracker will visually guide you through pending actions and next steps as your application progresses.</p>
+            
+            <div class="journey-tracker-ui">
+                <div class="jt-step active">
+                    <div class="jt-icon"><i class="ph ph-pencil-simple"></i></div>
+                    <div class="jt-details">
+                        <h4>Draft Initiation</h4>
+                        <p>Fill out forms and submit documents.</p>
+                        <span class="jt-status status-pending">Current Action</span>
+                    </div>
+                </div>
+                <div class="jt-line"></div>
+                <div class="jt-step">
+                    <div class="jt-icon"><i class="ph ph-magnifying-glass"></i></div>
+                    <div class="jt-details">
+                        <h4>Government Review</h4>
+                        <p>Verification by local authorities.</p>
+                        <span class="jt-status text-muted">Upcoming</span>
+                    </div>
+                </div>
+                <div class="jt-line"></div>
+                <div class="jt-step">
+                    <div class="jt-icon"><i class="ph ph-credit-card"></i></div>
+                    <div class="jt-details">
+                        <h4>Fee Payment</h4>
+                        <p>Payment of stamp duty & taxes.</p>
+                        <span class="jt-status text-muted">Upcoming</span>
+                    </div>
+                </div>
+                <div class="jt-line"></div>
+                <div class="jt-step">
+                    <div class="jt-icon"><i class="ph ph-file-pdf"></i></div>
+                    <div class="jt-details">
+                        <h4>Digital Registration</h4>
+                        <p>Issuance of official property certificate.</p>
+                        <span class="jt-status text-muted">Final Step</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Features List Section (Completion & Registration) -->
+        <section class="dash-section completion-registration">
+            <h2 class="section-title">Finalizing Your Registration</h2>
+            <div class="completion-content">
+                <div class="completion-text">
+                    <p><strong>Final Review:</strong> Before the process concludes, you will have a 48-hour window to review the final drafted certificate for any factual errors.</p>
+                    <p><strong>Payment Guidance:</strong> You will receive a secure payment link to settle all government fees via the official payment gateway. A full, itemized receipt is generated instantly.</p>
+                    <p><strong>Confirmation:</strong> Upon successful registration, you will receive your digitally-signed, legally valid Property Certificate via email, and it will be permanently stored in your <em>My Documents</em> vault.</p>
+                </div>
+                <div class="completion-visual">
+                    <div class="cert-mockup">
+                        <i class="ph ph-seal-check cert-seal"></i>
+                        <div class="cert-lines">
+                            <div class="cert-line w-80"></div>
+                            <div class="cert-line w-60"></div>
+                            <div class="cert-line w-100 mt-md"></div>
+                            <div class="cert-line w-90"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="footer">
+        <div class="container dash-footer-container">
+            <div class="footer-bottom">
+                <div class="logo small-logo">
+                    <i class="ph ph-buildings"></i>
+                    <span>GovProp</span>
+                </div>
+                <p>&copy; 2026 Government Property Authority. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

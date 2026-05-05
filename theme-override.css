@@ -1,0 +1,267 @@
+/* Light Theme & Government Portal Overrides */
+:root {
+    --gov-blue-900: #001a33;
+    --gov-blue-800: #002B5C; /* Navy Blue */
+    --gov-blue-700: #004080;
+    --gov-blue-600: #005662; /* Dark Cyan */
+    --gov-blue-500: #007A8C; /* Teal */
+    --accent-gold: #F47C36; /* Saffron/Orange */
+    --accent-gold-light: #FF9E66;
+    
+    --text-main: #1a1a1a;
+    --text-muted: #4a5568;
+    --bg-main: #FFFFFF;
+    --bg-secondary: #F8F9FA;
+    --bg-tertiary: #FFFFFF;
+    --glass-bg: #ffffff;
+    --glass-border: #e2e8f0;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--gov-blue-800);
+}
+
+/* Accessibility Top Bar */
+.access-top-bar {
+    background-color: var(--gov-blue-900);
+    color: #ffffff;
+    padding: 0.4rem 0;
+    font-size: 0.85rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.access-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-sm);
+}
+
+.skip-link {
+    color: #ffffff;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.access-tools {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.access-btn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-weight: 500;
+}
+
+.lang-toggle {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    padding: 0.2rem 0.6rem;
+    outline: none;
+}
+.lang-toggle option {
+    color: #000;
+}
+
+/* Floating Access Button */
+.floating-access {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: var(--gov-blue-500);
+    color: #ffffff;
+    border: 3px solid #ffffff;
+    box-shadow: var(--shadow-lg);
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform var(--transition-fast), background var(--transition-fast);
+}
+
+.floating-access:hover {
+    transform: scale(1.1);
+    background-color: var(--gov-blue-600);
+}
+
+/* Navbar overrides */
+.navbar {
+    top: 36px; /* below top bar */
+    background: #ffffff !important;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: var(--shadow-sm);
+}
+
+.navbar .logo {
+    color: var(--gov-blue-800);
+}
+
+.navbar .nav-links a {
+    color: var(--gov-blue-800);
+    font-weight: 600;
+}
+
+.navbar .nav-links a:hover, .navbar .nav-links a.active {
+    color: var(--accent-gold);
+}
+
+.navbar .nav-links a::after {
+    background-color: var(--accent-gold);
+}
+
+.nav-search {
+    display: flex;
+    align-items: center;
+    background: var(--bg-secondary);
+    border: 1px solid #e2e8f0;
+    border-radius: 50px;
+    padding: 0.5rem 1.2rem;
+    color: var(--text-muted);
+}
+.nav-search input {
+    border: none;
+    background: transparent;
+    outline: none;
+    margin-left: 0.5rem;
+    color: var(--text-main);
+    width: 150px;
+}
+
+/* Global specific overrides for light theme */
+.dash-header h1, .dash-header p, .support-header h1, .support-header p, .learn-header h1, .learn-header p, .community-header h1, .community-header p {
+    color: #ffffff !important;
+}
+
+.dash-header, .support-header, .learn-header, .community-header {
+    background: linear-gradient(135deg, var(--gov-blue-800), var(--gov-blue-600)) !important;
+}
+
+.feature-card, .stat-card, .step-card, .app-card, .dash-stat-card, .tracker-card, .ticket-card, .channel-card, .popular-card, .expert-card, .guide-card, .legal-card, .doc-type, .lq-card, .guide-link-card, .cq-card, .thread-card, .action-item, .quick-card, .notification-item, .detail-item, .setting-group {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+    color: var(--text-main);
+    box-shadow: var(--shadow-sm);
+}
+
+.app-card .app-body h4, .dash-stat-card h3, .stat-info h3, .guide-card h3, .channel-card h3, .expert-card h4, .detail-item p, .hi-content h4, .saved-content h4, .doc-mini-info h4 {
+    color: var(--gov-blue-800) !important;
+}
+
+.hi-content p, .saved-content span, .doc-mini-info span {
+    color: var(--text-muted) !important;
+}
+
+.section-header h2 {
+    background: none !important;
+    -webkit-text-fill-color: initial !important;
+    color: var(--gov-blue-800) !important;
+}
+
+.badge {
+    color: var(--accent-gold) !important;
+    border-color: var(--accent-gold) !important;
+    background: rgba(244, 124, 54, 0.1) !important;
+}
+
+/* Hero section gradient */
+.hero {
+    background-image: none !important;
+    background: linear-gradient(135deg, var(--gov-blue-600), var(--gov-blue-800)) !important;
+}
+
+.hero-overlay {
+    display: none;
+}
+
+.hero-content h1 {
+    background: none !important;
+    -webkit-text-fill-color: initial !important;
+    color: #ffffff !important;
+}
+
+.hero-content p {
+    color: #e2e8f0 !important;
+}
+
+/* Card-based carousel for Hero */
+.hero-carousel-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 2rem;
+    padding: 0 10vw;
+    scrollbar-width: none;
+    margin-top: 2rem;
+}
+
+.hero-slide {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    background: #ffffff;
+    border-radius: var(--radius-lg);
+    padding: 3rem 2rem;
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+}
+
+.hero-slide h2 { color: var(--gov-blue-800); font-size: 2.5rem; margin-bottom: 1rem; }
+.hero-slide p { color: var(--text-muted); font-size: 1.2rem; margin-bottom: 2rem; }
+
+/* Dashboard Nav adjustments */
+.nav-actions, .nav-profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Tables and forms */
+.fees-table th { background: var(--bg-secondary) !important; color: var(--gov-blue-800) !important; border-color: #e2e8f0 !important;}
+.fees-table td { border-color: #e2e8f0 !important; color: var(--text-main) !important; }
+.fees-table td strong { color: var(--gov-blue-800) !important; }
+
+.search-large input, .form-control {
+    background-color: #ffffff !important;
+    border-color: #cbd5e0 !important;
+    color: var(--text-main) !important;
+}
+
+.search-large input:focus, .form-control:focus {
+    border-color: var(--gov-blue-500) !important;
+    box-shadow: 0 0 0 1px var(--gov-blue-500) !important;
+}
+
+.faq-question {
+    color: var(--gov-blue-800) !important;
+}
+.faq-answer {
+    background-color: var(--bg-secondary) !important;
+}
+.faq-answer p {
+    color: var(--text-muted) !important;
+    border-top-color: #e2e8f0 !important;
+}

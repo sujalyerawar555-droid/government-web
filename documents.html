@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Documents - GovProp</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme-override.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="documents.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="dashboard-body">
+
+    <!-- Accessibility Top Bar -->
+    <div class="access-top-bar">
+        <div class="container access-container">
+            <a href="#main-content" class="skip-link">Skip to main content</a>
+            <div class="access-tools">
+                <button class="access-btn"><i class="ph ph-text-t"></i> A+</button>
+                <button class="access-btn"><i class="ph ph-text-t" style="font-size:0.8em"></i> A-</button>
+                <select class="lang-toggle">
+                    <option>English</option>
+                    <option>Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar dashboard-nav" id="main-nav">
+        <div class="nav-container dash-nav-container">
+            <div class="logo">
+                <i class="ph ph-buildings"></i>
+                <span>GovProp</span>
+            </div>
+            <ul class="nav-links dash-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="journey.html">Start Journey</a></li>
+                <li><a href="documents.html" class="active">My Documents</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="support.html">Help & Support</a></li>
+            </ul>
+            <div class="nav-profile">
+                <div class="nav-search">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search portal...">
+                </div>
+                <a href="profile.html" class="profile-btn">
+                    <img src="https://ui-avatars.com/api/?name=Citizen+User&background=112240&color=d69e2e" alt="Profile" class="avatar">
+                    <span>My Profile</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <!-- 2. Header Section -->
+        <header class="dash-header docs-header">
+            <div class="dash-welcome">
+                <h1>My Document Vault</h1>
+                <p>A secure repository to manage, organize, and track all official files required for your real estate transactions. Ensure your profile stays up to date to prevent any processing delays.</p>
+            </div>
+            <div class="header-action">
+                <a href="#upload" class="btn btn-primary"><i class="ph ph-upload-simple"></i> Upload New</a>
+            </div>
+        </header>
+
+        <!-- 3. Features List Section (Highlights) -->
+        <section class="dash-section doc-highlights">
+            <h2 class="section-title">Capabilities Overview</h2>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="hl-icon text-blue"><i class="ph ph-files"></i></div>
+                    <h4>Manage Files</h4>
+                    <p>Easily view your uploaded documents and instantly identify any missing files required for your journey.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="hl-icon text-gold"><i class="ph ph-folders"></i></div>
+                    <h4>Category Organization</h4>
+                    <p>Keep your vault tidy by organizing documents logically by Identity, Financial, Property, or Legal tags.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="hl-icon text-green"><i class="ph ph-shield-check"></i></div>
+                    <h4>Verification Monitoring</h4>
+                    <p>Track the real-time review status of every submission by official government clerks.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Gallery Section (Document Categories) -->
+        <section class="dash-section doc-categories">
+            <h2 class="section-title">Document Categories</h2>
+            <div class="category-gallery">
+                <div class="category-tile active">
+                    <i class="ph ph-identification-badge"></i>
+                    <h4>Identity</h4>
+                    <span>4 Files</span>
+                </div>
+                <div class="category-tile">
+                    <i class="ph ph-house"></i>
+                    <h4>Property</h4>
+                    <span>2 Files</span>
+                </div>
+                <div class="category-tile">
+                    <i class="ph ph-bank"></i>
+                    <h4>Financial</h4>
+                    <span>1 File</span>
+                </div>
+                <div class="category-tile">
+                    <i class="ph ph-scales"></i>
+                    <h4>Legal</h4>
+                    <span>0 Files</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Features List Section (Document List) -->
+        <section class="dash-section document-list-section">
+            <div class="section-header-row">
+                <h2 class="section-title">Identity Documents</h2>
+                <div class="filter-controls">
+                    <div class="search-bar">
+                        <i class="ph ph-magnifying-glass"></i>
+                        <input type="text" placeholder="Search documents...">
+                    </div>
+                </div>
+            </div>
+            <div class="table-responsive">
+                <table class="doc-table">
+                    <thead>
+                        <tr>
+                            <th>Document Name</th>
+                            <th>Date Added</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="doc-name">
+                                    <i class="ph ph-file-pdf"></i>
+                                    <div>
+                                        <strong>National_ID_Front.pdf</strong>
+                                        <span>2.4 MB</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Oct 12, 2026</td>
+                            <td><span class="status-badge badge-success">Uploaded</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="icon-btn" title="View"><i class="ph ph-eye"></i></button>
+                                    <button class="icon-btn" title="Download"><i class="ph ph-download-simple"></i></button>
+                                    <button class="icon-btn" title="Replace"><i class="ph ph-arrows-clockwise"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="doc-name">
+                                    <i class="ph ph-file-pdf"></i>
+                                    <div>
+                                        <strong>Proof_of_Address_Utility.pdf</strong>
+                                        <span>1.1 MB</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Oct 15, 2026</td>
+                            <td><span class="status-badge badge-success">Uploaded</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="icon-btn" title="View"><i class="ph ph-eye"></i></button>
+                                    <button class="icon-btn" title="Download"><i class="ph ph-download-simple"></i></button>
+                                    <button class="icon-btn" title="Replace"><i class="ph ph-arrows-clockwise"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="doc-name missing">
+                                    <i class="ph ph-warning-circle text-warning"></i>
+                                    <div>
+                                        <strong>Marriage_Certificate (Optional)</strong>
+                                        <span>Required if joint applicant</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>--</td>
+                            <td><span class="status-badge badge-warning">Missing</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn btn-outline btn-sm"><i class="ph ph-upload-simple"></i> Upload</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 6. CTA Form Section (Upload Documents) -->
+        <section class="dash-section doc-upload" id="upload">
+            <h2 class="section-title">Upload New File</h2>
+            <div class="upload-container">
+                <div class="upload-zone large-zone">
+                    <i class="ph ph-cloud-arrow-up"></i>
+                    <h3>Drag & Drop your files here</h3>
+                    <p>or click to browse from your computer</p>
+                    <span class="upload-formats">Supported formats: PDF, JPG, PNG, DOCX (Max size: 15MB)</span>
+                    <input type="file" class="file-input" multiple>
+                    <button class="btn btn-primary mt-md">Select Files</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Features List Section (Document Checklist) -->
+        <section class="dash-section dynamic-checklist">
+            <div class="section-header-row">
+                <h2 class="section-title">Purchase Application Checklist</h2>
+                <select class="form-control" style="width: 200px;">
+                    <option value="buy" selected>Service: Purchase</option>
+                    <option value="sell">Service: Sale</option>
+                    <option value="rent">Service: Rental</option>
+                </select>
+            </div>
+            <ul class="task-list">
+                <li class="task-item completed">
+                    <div class="task-status"><i class="ph ph-check-circle"></i></div>
+                    <div class="task-info">
+                        <h4>Buyer Identity Proof</h4>
+                        <p>National ID or Passport</p>
+                    </div>
+                </li>
+                <li class="task-item completed">
+                    <div class="task-status"><i class="ph ph-check-circle"></i></div>
+                    <div class="task-info">
+                        <h4>Tax Identification Number</h4>
+                        <p>Valid TIN certificate</p>
+                    </div>
+                </li>
+                <li class="task-item pending">
+                    <div class="task-status"><i class="ph ph-circle"></i></div>
+                    <div class="task-info">
+                        <h4>Draft Sale Agreement</h4>
+                        <p>Initial contract signed by both parties</p>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Upload</button>
+                </li>
+                <li class="task-item pending">
+                    <div class="task-status"><i class="ph ph-circle"></i></div>
+                    <div class="task-info">
+                        <h4>Source of Funds Declaration</h4>
+                        <p>Required for anti-money laundering compliance</p>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Upload</button>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 8. Features List Section (Verification Status) -->
+        <section class="dash-section verification-status">
+            <h2 class="section-title">Authority Review Status</h2>
+            <div class="status-grid">
+                <div class="status-card approved">
+                    <div class="sc-header">
+                        <i class="ph ph-check-circle"></i>
+                        <span class="sc-badge">Approved</span>
+                    </div>
+                    <h4>National_ID_Front.pdf</h4>
+                    <p>Verified on: Oct 14, 2026</p>
+                </div>
+                <div class="status-card reviewing">
+                    <div class="sc-header">
+                        <i class="ph ph-spinner-gap"></i>
+                        <span class="sc-badge">Under Review</span>
+                    </div>
+                    <h4>Proof_of_Address_Utility.pdf</h4>
+                    <p>Submitted: Oct 15, 2026</p>
+                </div>
+                <div class="status-card rejected">
+                    <div class="sc-header">
+                        <i class="ph ph-x-circle"></i>
+                        <span class="sc-badge">Rejected</span>
+                    </div>
+                    <h4>Property_Title_Scan.pdf</h4>
+                    <p>Reviewed: Oct 16, 2026</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Features List Section (Issues & Corrections) -->
+        <section class="dash-section issues-corrections border-danger">
+            <h2 class="section-title text-danger"><i class="ph ph-warning"></i> Attention Required</h2>
+            <div class="issue-list">
+                <div class="issue-item">
+                    <div class="issue-details">
+                        <h4>Property_Title_Scan.pdf</h4>
+                        <p class="issue-reason"><strong>Error:</strong> The uploaded document is blurry and the property dimensions are illegible. The notary seal is also partially cut off.</p>
+                        <p class="issue-instruction"><strong>Instruction:</strong> Please scan the original document again at 300 DPI or higher, ensuring all four corners of the page are visible.</p>
+                    </div>
+                    <div class="issue-action">
+                        <button class="btn btn-danger"><i class="ph ph-upload-simple"></i> Re-Upload Document</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="footer">
+        <div class="container dash-footer-container">
+            <div class="footer-bottom">
+                <div class="logo small-logo">
+                    <i class="ph ph-buildings"></i>
+                    <span>GovProp Vault</span>
+                </div>
+                <p>&copy; 2026 Government Property Authority. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Data Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

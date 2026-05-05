@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Center - GovProp</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme-override.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="learn.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="dashboard-body">
+
+    <!-- Accessibility Top Bar -->
+    <div class="access-top-bar">
+        <div class="container access-container">
+            <a href="#main-content" class="skip-link">Skip to main content</a>
+            <div class="access-tools">
+                <button class="access-btn"><i class="ph ph-text-t"></i> A+</button>
+                <button class="access-btn"><i class="ph ph-text-t" style="font-size:0.8em"></i> A-</button>
+                <select class="lang-toggle">
+                    <option>English</option>
+                    <option>Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar dashboard-nav" id="main-nav">
+        <div class="nav-container dash-nav-container">
+            <div class="logo">
+                <i class="ph ph-buildings"></i>
+                <span>GovProp</span>
+            </div>
+            <ul class="nav-links dash-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="journey.html">Start Journey</a></li>
+                <li><a href="documents.html">My Documents</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="learn.html" class="active">Learn</a></li>
+                <li><a href="support.html">Help & Support</a></li>
+            </ul>
+            <div class="nav-profile">
+                <div class="nav-search">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search portal...">
+                </div>
+                <a href="profile.html" class="profile-btn">
+                    <img src="https://ui-avatars.com/api/?name=Citizen+User&background=112240&color=d69e2e" alt="Profile" class="avatar">
+                    <span>My Profile</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-container learn-container">
+
+        <!-- 2. Header Section -->
+        <header class="dash-header learn-header">
+            <div class="dash-welcome">
+                <h1>Citizen Educational Center</h1>
+                <p>Empowering you with the knowledge to navigate real estate transactions confidently. Access official guides, understand legal frameworks, and master the property registration process.</p>
+            </div>
+            <div class="header-action">
+                <div class="search-bar search-large">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search guides, terms, or FAQs...">
+                </div>
+            </div>
+        </header>
+
+        <!-- 3. Features List Section (Quick Links) -->
+        <section class="dash-section quick-links-section">
+            <h2 class="sr-only">Learn Quick Links</h2>
+            <div class="learn-quick-grid">
+                <a href="#overview" class="lq-card"><i class="ph ph-compass"></i> Overview</a>
+                <a href="#guides" class="lq-card"><i class="ph ph-books"></i> Property Guides</a>
+                <a href="#legal" class="lq-card"><i class="ph ph-scales"></i> Legal & Process Basics</a>
+                <a href="#documents" class="lq-card"><i class="ph ph-file-text"></i> Document Guidance</a>
+                <a href="#fees" class="lq-card"><i class="ph ph-calculator"></i> Fees & Charges</a>
+                <a href="#faqs" class="lq-card"><i class="ph ph-question"></i> FAQs</a>
+                <a href="#tips" class="lq-card"><i class="ph ph-lightbulb"></i> Tips & Best Practices</a>
+            </div>
+        </section>
+
+        <!-- 4. Feature Section (Overview / Start Here) -->
+        <section class="dash-section" id="overview">
+            <div class="overview-content">
+                <div class="oc-text">
+                    <h2 class="section-title">Start Here: How to Use the Learn Center</h2>
+                    <p>Welcome to the official educational hub for the GovProp platform. We have structured this center to guide you logically through the complexities of real estate.</p>
+                    <ul class="oc-list">
+                        <li><i class="ph ph-check-circle text-gold"></i> <strong>For Beginners:</strong> Start with the Property Guides to understand the high-level workflow.</li>
+                        <li><i class="ph ph-check-circle text-gold"></i> <strong>For Current Transactions:</strong> Consult the Document Guidance and Fees sections to prepare your submission.</li>
+                        <li><i class="ph ph-check-circle text-gold"></i> <strong>For Troubleshooting:</strong> Use the search bar or jump to the FAQs section for immediate answers.</li>
+                    </ul>
+                </div>
+                <div class="oc-visual">
+                    <i class="ph ph-student text-blue"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Features List Section (Property Guides) -->
+        <section class="dash-section" id="guides">
+            <h2 class="section-title"><i class="ph ph-books text-blue"></i> Property Guides</h2>
+            <div class="guides-grid">
+                <div class="guide-card">
+                    <div class="gc-icon"><i class="ph ph-house-line"></i></div>
+                    <h3>Purchase Guide</h3>
+                    <p>Learn how to safely buy property, verify seller titles, and register the deed securely.</p>
+                    <a href="#" class="btn btn-outline btn-sm">Read Guide <i class="ph ph-arrow-right"></i></a>
+                </div>
+                <div class="guide-card">
+                    <div class="gc-icon"><i class="ph ph-hand-coins"></i></div>
+                    <h3>Sale Guide</h3>
+                    <p>Understand your obligations as a seller, from listing documentation to final transfer of ownership.</p>
+                    <a href="#" class="btn btn-outline btn-sm">Read Guide <i class="ph ph-arrow-right"></i></a>
+                </div>
+                <div class="guide-card">
+                    <div class="gc-icon"><i class="ph ph-keys"></i></div>
+                    <h3>Rental Guide</h3>
+                    <p>Discover how to draft standardized lease agreements that protect both landlords and tenants.</p>
+                    <a href="#" class="btn btn-outline btn-sm">Read Guide <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Features List Section (Legal & Process Basics) -->
+        <section class="dash-section" id="legal">
+            <h2 class="section-title"><i class="ph ph-scales text-gold"></i> Legal & Process Basics</h2>
+            <div class="legal-grid">
+                <a href="#" class="legal-card">
+                    <div class="lc-icon"><i class="ph ph-translate"></i></div>
+                    <div class="lc-content">
+                        <h4>Terms Explained</h4>
+                        <p>A glossary of common real estate jargon (e.g., Encumbrance, Conveyance, Easement).</p>
+                    </div>
+                </a>
+                <a href="#" class="legal-card">
+                    <div class="lc-icon"><i class="ph ph-users-three"></i></div>
+                    <div class="lc-content">
+                        <h4>Ownership Rules</h4>
+                        <p>The legal differences between Sole Ownership, Joint Tenancy, and Corporate Titles.</p>
+                    </div>
+                </a>
+                <a href="#" class="legal-card">
+                    <div class="lc-icon"><i class="ph ph-git-merge"></i></div>
+                    <div class="lc-content">
+                        <h4>The Registration Process</h4>
+                        <p>A breakdown of the legal lifecycle of a property transfer through the government portal.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 7. Feature Section (Document Guidance) -->
+        <section class="dash-section" id="documents">
+            <h2 class="section-title"><i class="ph ph-file-text text-green"></i> Document Guidance</h2>
+            <div class="docs-guidance-content">
+                <p class="mb-md">Proper documentation is the foundation of a legal property transaction. Incorrect or missing documents are the #1 cause of delays. Here is what you need to know about essential files.</p>
+                <div class="doc-types-grid">
+                    <div class="doc-type">
+                        <h4><i class="ph ph-identification-card text-blue"></i> Identity Proof</h4>
+                        <p>Must be a valid National ID or Passport. Used to verify citizenship and legal capacity to transact.</p>
+                    </div>
+                    <div class="doc-type">
+                        <h4><i class="ph ph-certificate text-gold"></i> Title Deed</h4>
+                        <p>The absolute proof of ownership. We require a high-resolution scan showing the original registrar's seal.</p>
+                    </div>
+                    <div class="doc-type">
+                        <h4><i class="ph ph-receipt text-green"></i> Tax Clearance</h4>
+                        <p>A certificate proving no outstanding property taxes exist prior to the transfer of ownership.</p>
+                    </div>
+                    <div class="doc-type">
+                        <h4><i class="ph ph-file-signature text-purple"></i> Draft Agreement</h4>
+                        <p>The initial contract signed by both parties outlining the terms, conditions, and agreed price.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Feature Section (Fees & Charges) -->
+        <section class="dash-section" id="fees">
+            <h2 class="section-title"><i class="ph ph-calculator text-orange"></i> Fees & Charges Breakdown</h2>
+            <div class="fees-content">
+                <p class="mb-md">GovProp ensures 100% transparency regarding transaction costs. Fees are calculated automatically based on property value and jurisdiction. No hidden charges exist.</p>
+                
+                <div class="fees-table-container">
+                    <table class="fees-table">
+                        <thead>
+                            <tr>
+                                <th>Charge Type</th>
+                                <th>Description</th>
+                                <th>Typical Rate</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Stamp Duty</strong></td>
+                                <td>Mandatory government tax on property transfer.</td>
+                                <td>2% - 5% of property value</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Registration Fee</strong></td>
+                                <td>Administrative fee for updating the National Registry.</td>
+                                <td>Fixed: $150.00</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Verification Fee</strong></td>
+                                <td>Cost of legal review and title verification.</td>
+                                <td>Fixed: $50.00</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Platform Processing</strong></td>
+                                <td>Digital infrastructure and secure storage fee.</td>
+                                <td>Fixed: $25.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. FAQ Section -->
+        <section class="dash-section" id="faqs">
+            <h2 class="section-title"><i class="ph ph-question text-blue"></i> Frequently Asked Questions</h2>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How long does the online registration process take?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Typically, if all documents are uploaded correctly and verified, the process takes between 7 to 14 business days. You can track the exact status in your Dashboard.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I cancel an application once it has started?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, applications can be canceled before the final "Fee Payment" stage. Once fees are paid and the digital certificate is issued, the transaction is legally binding and cannot be canceled through the portal.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What happens if my document is rejected?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>If a document is rejected, you will receive an immediate notification explaining the exact error (e.g., blurry image, missing signature). You can then upload a corrected version in the "My Documents" section.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is the digital certificate as valid as a paper deed?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. The GovProp digital certificate uses cryptographic signatures and is legally recognized as the absolute proof of ownership by all national courts and financial institutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Feature Section (Tips & Best Practices) -->
+        <section class="dash-section" id="tips">
+            <div class="tips-banner">
+                <div class="tips-header">
+                    <h2 class="section-title"><i class="ph ph-lightbulb"></i> Tips & Best Practices</h2>
+                    <p>Actionable advice for a smooth, secure, and confident transaction.</p>
+                </div>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-number">1</div>
+                        <h4>Double-Check Details</h4>
+                        <p>Always ensure the names on your application exactly match your National ID. Even a small typo can trigger a rejection.</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-number">2</div>
+                        <h4>Scan with Care</h4>
+                        <p>Use a proper scanner app for documents, not just a casual photo. Ensure all four corners of the page are visible and the text is sharp.</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-number">3</div>
+                        <h4>Verify the Seller</h4>
+                        <p>Before initiating a purchase, use the "Property Verification" tool to ensure the seller's name matches the current registered title.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 11. Footer -->
+    <footer class="footer">
+        <div class="container dash-footer-container">
+            <div class="footer-bottom">
+                <div class="logo small-logo">
+                    <i class="ph ph-buildings"></i>
+                    <span>GovProp Learn</span>
+                </div>
+                <p>&copy; 2026 Government Property Authority. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Accessibility -->
+    <button class="floating-access" title="Accessibility Menu"><i class="ph ph-person"></i></button>
+
+    <!-- Scripts -->
+    <script src="learn.js"></script>
+</body>
+</html>
